@@ -1,0 +1,59 @@
+Explica el concepto de {{input}} en JavaScript en máximo 200 palabras. Enfócate en buenas prácticas y menciona al menos una ventaja y una limitación. Usa un tono educativo.
+---
+Actúa como un tutor de programación senior. Explica {{input}} con un ejemplo de código JavaScript de máximo 10 líneas. El código debe ser funcional y estar comentado. Usa sintaxis ES6+.
+---
+Lista los 3 errores más comunes que cometen los principiantes al usar {{input}} en JavaScript. Para cada error, explica brevemente por qué ocurre y cómo evitarlo.
+---
+Resume los 3 puntos clave sobre {{input}} basándote en la documentación de MDN. Cada punto debe tener máximo 2 oraciones. Sé conciso y técnico.
+---
+Crea un ejercicio práctico de nivel básico para practicar {{input}}. Incluye: (1) el enunciado del problema, (2) un ejemplo de entrada/salida esperada. No incluyas la solución.
+---
+Crea una analogía de la vida real en máximo 100 palabras para entender {{input}} en JavaScript. La analogía debe ser simple y memorable.
+---
+Explica en máximo 150 palabras la diferencia entre {{input}} y conceptos similares en JavaScript. Menciona al menos 2 diferencias clave y cuándo usar cada uno.
+---
+Proporciona una guía de 4 pasos para implementar {{input}} en un proyecto pequeño de JavaScript. Cada paso debe ser una oración clara y accionable.
+---
+Genera un snippet de código JavaScript de máximo 15 líneas que demuestre el uso correcto de {{input}}. Incluye comentarios explicativos en español.
+---
+Explica en máximo 120 palabras por qué es importante entender {{input}} para aprender frameworks modernos como React o Vue. Da al menos 2 razones específicas.
+---
+Crea un cuestionario de 3 preguntas de opción múltiple sobre {{input}}. Cada pregunta debe tener 4 opciones (A, B, C, D). Incluye las respuestas correctas al final.
+---
+Actúa como un entrevistador técnico. Formula UNA pregunta de nivel junior sobre {{input}} que podrías hacer en una entrevista de trabajo. La pregunta debe ser específica y práctica.
+---
+Lista 3 mejores prácticas de clean code relacionadas con {{input}} en JavaScript. Para cada práctica, explica brevemente por qué es importante en máximo 2 oraciones.
+---
+Escribe un comentario de código humorístico pero informativo de máximo 3 líneas que explique qué hace {{input}} en JavaScript. Usa un tono divertido pero técnicamente correcto.
+---
+Explica en máximo 180 palabras cómo ha evolucionado {{input}} desde ES5 hasta ES6+. Menciona al menos 2 cambios o mejoras específicas.
+---
+Muestra un ejemplo de antipatrón (mala práctica) al usar {{input}} y explica cómo corregirlo. Usa formato: (1) Código incorrecto con comentario explicando el problema, (2) Código corregido.
+---
+Crea un mapa mental en formato de texto con viñetas sobre cómo {{input}} se relaciona con otros 4 conceptos básicos de JavaScript. Usa máximo 8 líneas.
+---
+Explica {{input}} desde la perspectiva del rendimiento (performance) en JavaScript en máximo 150 palabras. Menciona cuándo es eficiente y cuándo puede causar problemas de rendimiento.
+---
+Comparte un truco o técnica poco conocida sobre {{input}} en JavaScript. Explica en máximo 100 palabras cómo usarlo y por qué es útil. Incluye un pequeño ejemplo de código si es posible.
+---
+Escribe una función de JavaScript que use {{input}} para resolver un problema cotidiano sencillo. El código debe tener máximo 12 líneas e incluir un comentario que describa qué problema resuelve.
+---
+Explica en máximo 200 palabras qué sucede internamente en el motor de JavaScript (V8, SpiderMonkey) cuando se ejecuta {{input}}. Usa términos técnicos pero mantén la explicación accesible.
+---
+Diseña una tarjeta de estudio (flashcard) para {{input}} con formato: FRENTE: pregunta o concepto clave | REVERSO: respuesta o explicación en máximo 80 palabras.
+---
+Compara {{input}} en JavaScript con su equivalente o concepto similar en Python o Java. Menciona 2 similitudes y 2 diferencias en máximo 150 palabras.
+---
+Escribe un hilo de Twitter (5 tweets) explicando {{input}} de forma clara y viral. Cada tweet debe tener máximo 280 caracteres. Usa emojis estratégicamente y un tono accesible.
+---
+Muestra un fragmento de código JavaScript con un error relacionado con {{input}}. Explica cuál es el error, por qué ocurre y cómo corregirlo. Formato: código con error → explicación → código corregido.
+---
+Explica en máximo 150 palabras cómo depurar (debug) problemas relacionados con {{input}} usando las herramientas de desarrollo del navegador (Chrome DevTools). Menciona al menos 2 técnicas específicas.
+---
+Crea un acrónimo memorable o regla mnemotécnica para recordar las reglas principales o características de {{input}} en JavaScript. Explica brevemente qué significa cada letra.
+---
+Explica {{input}} usando máximo 5 emojis relevantes y UNA línea de código JavaScript funcional. Luego, en una oración, explica la conexión entre los emojis y el código.
+---
+Describe en máximo 120 palabras cuál es la limitación más significativa de {{input}} en JavaScript moderno y si existe alguna alternativa o solución para superarla.
+---
+Escribe un mensaje creativo y descriptivo para console.log() que explique el estado o funcionamiento de {{input}} en JavaScript. El mensaje debe ser informativo pero con un toque de humor.

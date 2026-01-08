@@ -1,0 +1,62 @@
+title: Evaluación de Prompts en Español con Gemini
+description: Evaluación de 30 prompts con Google Gemini Flash 2.0
+
+prompts:
+  - file://prompts.txt
+
+providers:
+  - id: google:gemini-2.0-flash-exp
+    config:
+      apiKey: "AIzaSyAKJCz14SXdUsOoZqsmp4EnozI2KRM2bJM"  # Pon tu API key de Google AI Studio
+      temperature: 0.6
+      maxOutputTokens: 800
+
+evaluateOptions:
+  maxConcurrency: 10  # Gemini tiene mejores límites que OpenAI
+  delay: 500          # Medio segundo de delay
+  cache: true
+
+# 10 Tests diferentes con inputs correctos
+tests:
+  # Test 1: Variables
+  - vars:
+      input: "let, const y var"
+    assert:
+      - type: contains
+        value: "let"
+      - type: contains
+        value: "const"
+      - type: contains
+        value: "var"
+
+  # Test 2: Promesas y Async/Await (aserciones corregidas)
+  - vars:
+      input: "Promesas y Async/Await"
+    assert:
+      - type: contains-any
+        value: ["Promise", "promesa", "async", "await"]
+      - type: contains-any
+        value: ["then", "catch", "asíncrono"]
+
+# Tests de calidad aplicados a TODAS las respuestas
+defaultTest:
+  assert:
+    # Longitud mínima
+    - type: javascript
+      value: output.length > 50
+    
+    # Que esté en español
+    - type: javascript
+      value: |
+        const spanishWords = ['el', 'la', 'de', 'en', 'que', 'y', 'es', 'un', 'una', 'por'];
+        return spanishWords.some(word => output.toLowerCase().includes(` ${word} `));
+    
+    # No respuestas en inglés genéricas
+    - type: not-contains
+      value: "I apologize"
+    
+    - type: not-contains
+      value: "I cannot"
+    
+    - type: not-contains
+      value: "I'm sorry"
